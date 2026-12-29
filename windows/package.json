@@ -1,0 +1,47 @@
+{
+  "name": "soi",
+  "productName": "Soi",
+  "version": "1.0.0",
+  "description": "Chiếu màn hình iPhone lên máy tính Windows qua WiFi",
+  "author": "Soi",
+  "private": true,
+  "main": "src/main.js",
+  "scripts": {
+    "start": "electron .",
+    "test": "node --test test/unit.test.js",
+    "fake-phone": "node test/fake-phone.js",
+    "dist": "electron-builder --win zip --x64",
+    "installer": "electron-builder --win nsis --x64"
+  },
+  "build": {
+    "appId": "vn.soi.windows",
+    "productName": "Soi",
+    "files": [
+      "src/**/*",
+      "package.json"
+    ],
+    "electronLanguages": [
+      "vi",
+      "en-US"
+    ],
+    "win": {
+      "target": [
+        "zip"
+      ],
+      "icon": "build/icon.png",
+      "artifactName": "Soi-Windows-${version}.${ext}"
+    },
+    "nsis": {
+      "oneClick": true,
+      "perMachine": false,
+      "artifactName": "Soi-Setup-${version}.${ext}"
+    }
+  },
+  "devDependencies": {
+    "electron": "^45.8.2",
+    "electron-builder": "^26.18.0"
+  },
+  "dependencies": {
+    "multicast-dns": "^7.2.5"
+  }
+}

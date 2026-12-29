@@ -1,0 +1,518 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0C921633372F948384191333 /* SoiConnection.swift in Sources */ = {isa = PBXBuildFile; fileRef = F4B745448136DC8600405A58 /* SoiConnection.swift */; };
+		0DF818F8089ADF80A150FE7E /* SharedStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 100AAE2190BD3DAA9FA52475 /* SharedStore.swift */; };
+		263BB69444CE54449A32984A /* BroadcastButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1EEC0927C74A7BF00684C517 /* BroadcastButton.swift */; };
+		402A3F217C11D550A4421D81 /* Handshake.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9DD49477B745AC1551D1049F /* Handshake.swift */; };
+		43E7366539614FD898E24FA3 /* AppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 37311B4285D8A5CC644B0655 /* AppModel.swift */; };
+		4698F3F3B91725A9D658D5B3 /* VideoEncoder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 19A446F68A58DAB6D2B0687B /* VideoEncoder.swift */; };
+		4BC4D0FB8978C930CDA357FC /* SharedStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 100AAE2190BD3DAA9FA52475 /* SharedStore.swift */; };
+		4C37F31E53F2572EE9FA9EF7 /* SoiApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = CD83900C2E9880A1A2A88E99 /* SoiApp.swift */; };
+		53E4B56F4B6578EFB62B49A0 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 0CE500A01B860AE9055AABF7 /* Assets.xcassets */; };
+		55283E490EAA43B91E0D3A99 /* AudioPacker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4FF1D171C9711B7CC903C74B /* AudioPacker.swift */; };
+		5D94925382A07074DEDEBC2E /* SampleHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = A3D629BD82E81D9260B2B9FA /* SampleHandler.swift */; };
+		6F69AACA81AB35FCF44AE2EF /* Handshake.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9DD49477B745AC1551D1049F /* Handshake.swift */; };
+		A8DFD49D94287237A4E7ECFD /* Wire.swift in Sources */ = {isa = PBXBuildFile; fileRef = 989F29C66E7ED8F0A0F97FDC /* Wire.swift */; };
+		C58BB4C17D00B20A59591D5A /* SoiConnection.swift in Sources */ = {isa = PBXBuildFile; fileRef = F4B745448136DC8600405A58 /* SoiConnection.swift */; };
+		CE3324521836E23805CE2813 /* Views.swift in Sources */ = {isa = PBXBuildFile; fileRef = E93C6EC989B5F6E9D86163CE /* Views.swift */; };
+		D00B69BBCB6063E9725BC969 /* Wire.swift in Sources */ = {isa = PBXBuildFile; fileRef = 989F29C66E7ED8F0A0F97FDC /* Wire.swift */; };
+		D1A72C8DC19634A8AA1A66D3 /* SoiBroadcast.appex in Embed App Extensions */ = {isa = PBXBuildFile; fileRef = 20AC6F0313814A86E523B69D /* SoiBroadcast.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		FF72111E5C6F9C4E8D5660CA /* Style.swift in Sources */ = {isa = PBXBuildFile; fileRef = D3612E4F87F12371054230C5 /* Style.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		8C92F6107B88FDEFAD24A43D /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 9A6584C621443ABA16FA34BB /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = FA78AD567CD09D34A1E8ADF2;
+			remoteInfo = SoiBroadcast;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		796117EB9450C3A64AF96032 /* Embed App Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				D1A72C8DC19634A8AA1A66D3 /* SoiBroadcast.appex in Embed App Extensions */,
+			);
+			name = "Embed App Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		0CE500A01B860AE9055AABF7 /* Assets.xcassets */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		100AAE2190BD3DAA9FA52475 /* SharedStore.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SharedStore.swift; sourceTree = "<group>"; };
+		19A446F68A58DAB6D2B0687B /* VideoEncoder.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = VideoEncoder.swift; sourceTree = "<group>"; };
+		1EEC0927C74A7BF00684C517 /* BroadcastButton.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BroadcastButton.swift; sourceTree = "<group>"; };
+		20AC6F0313814A86E523B69D /* SoiBroadcast.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = SoiBroadcast.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		309E755CCF800FA6BED2E6EA /* Soi.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Soi.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		33C752EED1CE5358B94B7637 /* Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		37311B4285D8A5CC644B0655 /* AppModel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = AppModel.swift; sourceTree = "<group>"; };
+		4B1CC71FED92D36F6CB3FF2E /* Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		4FF1D171C9711B7CC903C74B /* AudioPacker.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = AudioPacker.swift; sourceTree = "<group>"; };
+		6F84B6405979551EFD8C6F1D /* SoiBroadcast.entitlements */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.entitlements; path = SoiBroadcast.entitlements; sourceTree = "<group>"; };
+		989F29C66E7ED8F0A0F97FDC /* Wire.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Wire.swift; sourceTree = "<group>"; };
+		9DD49477B745AC1551D1049F /* Handshake.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Handshake.swift; sourceTree = "<group>"; };
+		A3D629BD82E81D9260B2B9FA /* SampleHandler.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SampleHandler.swift; sourceTree = "<group>"; };
+		CD83900C2E9880A1A2A88E99 /* SoiApp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SoiApp.swift; sourceTree = "<group>"; };
+		D3612E4F87F12371054230C5 /* Style.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Style.swift; sourceTree = "<group>"; };
+		DCACA23F0CD81E8F197CAE31 /* Soi.entitlements */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.entitlements; path = Soi.entitlements; sourceTree = "<group>"; };
+		E93C6EC989B5F6E9D86163CE /* Views.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Views.swift; sourceTree = "<group>"; };
+		F4B745448136DC8600405A58 /* SoiConnection.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SoiConnection.swift; sourceTree = "<group>"; };
+		F520851142761E0905FED8F3 /* Config.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = Config.xcconfig; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		10A5A7366D4918BAEB8C2A20 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		74F649A7290D32AE6981B818 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		1940C0F7C5F012714E05936D /* App */ = {
+			isa = PBXGroup;
+			children = (
+				37311B4285D8A5CC644B0655 /* AppModel.swift */,
+				1EEC0927C74A7BF00684C517 /* BroadcastButton.swift */,
+				CD83900C2E9880A1A2A88E99 /* SoiApp.swift */,
+				D3612E4F87F12371054230C5 /* Style.swift */,
+				E93C6EC989B5F6E9D86163CE /* Views.swift */,
+				0CE500A01B860AE9055AABF7 /* Assets.xcassets */,
+				33C752EED1CE5358B94B7637 /* Info.plist */,
+				DCACA23F0CD81E8F197CAE31 /* Soi.entitlements */,
+			);
+			name = App;
+			path = App;
+			sourceTree = "<group>";
+		};
+		8C716289D5403175E1B07E95 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				309E755CCF800FA6BED2E6EA /* Soi.app */,
+				20AC6F0313814A86E523B69D /* SoiBroadcast.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		A84434D26DDE0444BF01D46C = {
+			isa = PBXGroup;
+			children = (
+				8C716289D5403175E1B07E95 /* Products */,
+				F520851142761E0905FED8F3 /* Config.xcconfig */,
+				1940C0F7C5F012714E05936D /* App */,
+				FA9AEC8765D7EA25A3D774A1 /* Broadcast */,
+				AD985473E9BB9495ED070DE5 /* Shared */,
+			);
+			sourceTree = "<group>";
+		};
+		AD985473E9BB9495ED070DE5 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				9DD49477B745AC1551D1049F /* Handshake.swift */,
+				100AAE2190BD3DAA9FA52475 /* SharedStore.swift */,
+				F4B745448136DC8600405A58 /* SoiConnection.swift */,
+				989F29C66E7ED8F0A0F97FDC /* Wire.swift */,
+			);
+			name = Shared;
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		FA9AEC8765D7EA25A3D774A1 /* Broadcast */ = {
+			isa = PBXGroup;
+			children = (
+				4FF1D171C9711B7CC903C74B /* AudioPacker.swift */,
+				A3D629BD82E81D9260B2B9FA /* SampleHandler.swift */,
+				19A446F68A58DAB6D2B0687B /* VideoEncoder.swift */,
+				4B1CC71FED92D36F6CB3FF2E /* Info.plist */,
+				6F84B6405979551EFD8C6F1D /* SoiBroadcast.entitlements */,
+			);
+			name = Broadcast;
+			path = Broadcast;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		92F854133DAE0118142B5996 /* Soi */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 208E560E39632D0EBCB76F41 /* Build configuration list for PBXNativeTarget "Soi" */;
+			buildPhases = (
+				32FF6EFC3200C1028AFB74F5 /* Sources */,
+				74F649A7290D32AE6981B818 /* Frameworks */,
+				7F7B91C79D8F572CE2A68206 /* Resources */,
+				796117EB9450C3A64AF96032 /* Embed App Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				71C33CF2108C5564AF134B74 /* PBXTargetDependency */,
+			);
+			name = Soi;
+			productName = Soi;
+			productReference = 309E755CCF800FA6BED2E6EA /* Soi.app */;
+			productType = "com.apple.product-type.application";
+		};
+		FA78AD567CD09D34A1E8ADF2 /* SoiBroadcast */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E760E87411CDF05CA49B0AC0 /* Build configuration list for PBXNativeTarget "SoiBroadcast" */;
+			buildPhases = (
+				F2822A74296A0C3D5CC9AA8A /* Sources */,
+				10A5A7366D4918BAEB8C2A20 /* Frameworks */,
+				7D49451797FE5D5D435B837F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SoiBroadcast;
+			productName = SoiBroadcast;
+			productReference = 20AC6F0313814A86E523B69D /* SoiBroadcast.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		9A6584C621443ABA16FA34BB /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+			};
+			buildConfigurationList = B4995EBF893CD5E64A8CED65 /* Build configuration list for PBXProject "Soi" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = vi;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				vi,
+				Base,
+			);
+			mainGroup = A84434D26DDE0444BF01D46C;
+			minimizedProjectReferenceProxies = 0;
+			preferredProjectObjectVersion = 100;
+			productRefGroup = 8C716289D5403175E1B07E95 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				92F854133DAE0118142B5996 /* Soi */,
+				FA78AD567CD09D34A1E8ADF2 /* SoiBroadcast */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		7D49451797FE5D5D435B837F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7F7B91C79D8F572CE2A68206 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				53E4B56F4B6578EFB62B49A0 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		32FF6EFC3200C1028AFB74F5 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				43E7366539614FD898E24FA3 /* AppModel.swift in Sources */,
+				263BB69444CE54449A32984A /* BroadcastButton.swift in Sources */,
+				4C37F31E53F2572EE9FA9EF7 /* SoiApp.swift in Sources */,
+				FF72111E5C6F9C4E8D5660CA /* Style.swift in Sources */,
+				CE3324521836E23805CE2813 /* Views.swift in Sources */,
+				6F69AACA81AB35FCF44AE2EF /* Handshake.swift in Sources */,
+				0DF818F8089ADF80A150FE7E /* SharedStore.swift in Sources */,
+				0C921633372F948384191333 /* SoiConnection.swift in Sources */,
+				D00B69BBCB6063E9725BC969 /* Wire.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F2822A74296A0C3D5CC9AA8A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				55283E490EAA43B91E0D3A99 /* AudioPacker.swift in Sources */,
+				5D94925382A07074DEDEBC2E /* SampleHandler.swift in Sources */,
+				4698F3F3B91725A9D658D5B3 /* VideoEncoder.swift in Sources */,
+				402A3F217C11D550A4421D81 /* Handshake.swift in Sources */,
+				4BC4D0FB8978C930CDA357FC /* SharedStore.swift in Sources */,
+				C58BB4C17D00B20A59591D5A /* SoiConnection.swift in Sources */,
+				A8DFD49D94287237A4E7ECFD /* Wire.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		71C33CF2108C5564AF134B74 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = SoiBroadcast;
+			target = FA78AD567CD09D34A1E8ADF2 /* SoiBroadcast */;
+			targetProxy = 8C92F6107B88FDEFAD24A43D /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		0ED499D3CA93CD92C9BF001C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = F520851142761E0905FED8F3 /* Config.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		251F6448549318B709584425 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_ENTITLEMENTS = Broadcast/SoiBroadcast.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Broadcast/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = "$(SOI_BUNDLE_ID).broadcast";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		57C0CD17002A0B6116F545CE /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = F520851142761E0905FED8F3 /* Config.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		8BD82E6A3A597E8D47717371 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_ENTITLEMENTS = App/Soi.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = App/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = "$(SOI_BUNDLE_ID)";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		AD47A01B8A0261E399F25CA7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_ENTITLEMENTS = App/Soi.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = App/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = "$(SOI_BUNDLE_ID)";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		F8FF60827846C0EF122387C4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_ENTITLEMENTS = Broadcast/SoiBroadcast.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Broadcast/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = "$(SOI_BUNDLE_ID).broadcast";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		208E560E39632D0EBCB76F41 /* Build configuration list for PBXNativeTarget "Soi" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8BD82E6A3A597E8D47717371 /* Release */,
+				AD47A01B8A0261E399F25CA7 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B4995EBF893CD5E64A8CED65 /* Build configuration list for PBXProject "Soi" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0ED499D3CA93CD92C9BF001C /* Debug */,
+				57C0CD17002A0B6116F545CE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E760E87411CDF05CA49B0AC0 /* Build configuration list for PBXNativeTarget "SoiBroadcast" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F8FF60827846C0EF122387C4 /* Release */,
+				251F6448549318B709584425 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 9A6584C621443ABA16FA34BB /* Project object */;
+}

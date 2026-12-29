@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' blob:">
+<title>Soi</title><link rel="stylesheet" href="style.css"></head>
+<body data-view="idle">
+<svg width="0" height="0" class="defs" aria-hidden="true"><defs>
+<symbol id="wifi" viewBox="0 0 24 24"><path d="M3 9a13 13 0 0 1 18 0M6 12.5a8.6 8.6 0 0 1 12 0M9 16a4.2 4.2 0 0 1 6 0"/><circle cx="12" cy="19" r=".8"/></symbol>
+<symbol id="pc" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="1.5"/><path d="M9 20h6M12 16v4"/></symbol>
+<symbol id="phone" viewBox="0 0 24 24"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></symbol>
+<symbol id="cam" viewBox="0 0 24 24"><path d="M4 8h3.5L9 5.500h6L16.500 8H20v11H4z"/><circle cx="12" cy="13" r="3.200"/></symbol>
+<symbol id="pin" viewBox="0 0 24 24"><path d="M9 3h6l-1 6 3 4H7l3-4zM12 13v8"/></symbol>
+<symbol id="full" viewBox="0 0 24 24"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/></symbol>
+<symbol id="stop" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="1.500"/></symbol>
+<symbol id="warn" viewBox="0 0 24 24"><path d="M12 4 2.800 20h18.400zM12 10v4.500M12 17v.5"/></symbol>
+<symbol id="gear" viewBox="0 0 24 24"><path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="17" r="2"/></symbol>
+</defs></svg>
+
+<div class="bar"><span id="title">Soi</span>
+  <span class="caps"><button id="gearBtn" class="gear" aria-label="Cài đặt" title="Cài đặt"><svg class="i"><use href="#gear"/></svg></button>
+  <button class="mn" data-win="min" aria-label="Thu nhỏ"></button><button class="mx" data-win="max" aria-label="Phóng to"></button><button class="cl" data-win="close" aria-label="Đóng"></button></span></div>
+
+<section class="view" data-for="idle">
+  <div class="mid"><svg class="i"><use href="#pc"/></svg><h1>Mở Soi trên iPhone</h1>
+    <p>Chọn máy tính <b class="hostname"></b> trong danh sách.</p>
+    <p class="net"><svg class="i"><use href="#wifi"/></svg><span class="network"></span></p>
+    <p id="notice" class="notice" role="status" hidden></p></div>
+  <footer>Không thấy máy tính? <button class="a" data-go="address">Kết nối bằng địa chỉ</button></footer>
+</section>
+
+<section class="view" data-for="address">
+  <div class="scroll"><h1>Kết nối bằng địa chỉ</h1>
+    <p>Trên iPhone, mở Soi, chọn <b>Nhập địa chỉ máy tính</b> rồi gõ:</p>
+    <div id="addresses"></div>
+    <h2>Vẫn không kết nối được?</h2>
+    <ul><li>Hai máy phải ở cùng một mạng. Mạng khách và WiFi quán cà phê thường chặn các máy thấy nhau.</li>
+    <li>Khi Windows hỏi về tường lửa, chọn cho phép Soi. Nếu đã lỡ từ chối, mở <b>Cho phép ứng dụng qua Tường lửa Windows</b> và đánh dấu cả hai ô của Soi.</li>
+    <li>Tắt VPN trên cả hai máy rồi thử lại.</li></ul></div>
+  <footer><button class="a" data-go="back">Quay lại</button></footer>
+</section>
+
+<section class="view" data-for="pairing">
+  <div class="mid"><p>Nhập mã này trên <b class="phoneName"></b></p><div class="code" id="code"></div><p id="codeLeft"></p></div>
+  <footer><button class="a" id="cancelPair">Hủy ghép nối</button></footer>
+</section>
+
+<section class="view" data-for="ready">
+  <div class="mid"><svg class="i"><use href="#phone"/></svg><h1>Đã ghép nối với <span class="phoneName"></span></h1><p>Bấm <b>Bắt đầu chiếu</b> trên iPhone.</p></div>
+  <footer><button class="a" id="disconnect">Ngắt kết nối</button></footer>
+</section>
+
+<section class="view video" data-for="live">
+  <div class="tools"><span class="live" id="liveText">Đang chiếu</span><span class="sp"></span>
+    <button id="shot" aria-label="Chụp ảnh" title="Chụp ảnh"><svg class="i"><use href="#cam"/></svg></button>
+    <button id="pinBtn" aria-label="Luôn nằm trên" title="Luôn nằm trên"><svg class="i"><use href="#pin"/></svg></button>
+    <button data-win="full" aria-label="Toàn màn hình" title="Toàn màn hình (F11)"><svg class="i"><use href="#full"/></svg></button>
+    <button id="stopBtn" aria-label="Dừng chiếu" title="Dừng chiếu"><svg class="i"><use href="#stop"/></svg></button></div>
+  <div class="stage"><canvas id="screen" role="img" aria-label="Màn hình iPhone"></canvas>
+    <p id="wait" class="wait">Đang chờ hình từ iPhone</p>
+    <div class="info" role="alert"><svg class="i"><use href="#warn"/></svg><p><b id="lostTitle"></b><span id="lostText"></span></p></div>
+    <div id="toast" class="toast" role="status" hidden><span></span><button class="a" id="openShot">Mở thư mục</button></div></div>
+</section>
+
+<section class="view" data-for="settings">
+  <div class="scroll set"><h1>Cài đặt</h1>
+    <label><span><b>Chất lượng hình</b>Giảm xuống nếu hình bị giật</span><select data-set="height"><option value="1080">Cao, 1080p</option><option value="720">Vừa, 720p</option><option value="540">Thấp, 540p</option></select></label>
+    <label><span><b>Độ mượt</b>60 khung hình cần WiFi 5 GHz</span><select data-set="fps"><option value="60">60 khung/giây</option><option value="30">30 khung/giây</option></select></label>
+    <label><span><b>Phát âm thanh trên máy tính</b>Chỉ âm thanh của ứng dụng</span><input type="checkbox" role="switch" data-set="audio"></label>
+    <label><span><b>Luôn nằm trên cửa sổ khác</b>Khi đang chiếu</span><input type="checkbox" role="switch" data-set="onTop"></label>
+    <label><span><b>Giao diện</b></span><select data-set="theme"><option value="system">Theo Windows</option><option value="light">Sáng</option><option value="dark">Tối</option></select></label>
+    <h2>iPhone đã ghép nối</h2><div id="phones"></div></div>
+  <footer><button class="a" data-go="back">Quay lại</button></footer>
+</section>
+<script src="player.js"></script><script src="ui.js"></script></body></html>

@@ -1,0 +1,8 @@
+// Đổi dòng này thành tên riêng của bạn (ví dụ com.tenban.soi). Apple không cho hai người dùng chung một mã.
+SOI_BUNDLE_ID = vn.soi.mirror
+
+// Mã nhóm (Team ID) của bạn. Có thể để trống rồi chọn trong Xcode, mục Signing & Capabilities.
+DEVELOPMENT_TEAM =
+
+MARKETING_VERSION = 1.0.0
+CURRENT_PROJECT_VERSION = 1
