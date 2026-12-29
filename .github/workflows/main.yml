@@ -1,0 +1,35 @@
+name: build
+on: [push, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  windows:
+    runs-on: windows-latest
+    defaults: { run: { working-directory: windows } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm ci
+      - run: npm test
+      - run: npm run installer -- --publish never
+      - uses: actions/upload-artifact@v4
+        with: { name: Soi-Windows, path: windows/dist/Soi-Setup-*.exe, if-no-files-found: error }
+  ios:
+    runs-on: macos-latest
+    defaults: { run: { working-directory: ios } }
+    steps:
+      - uses: actions/checkout@v4
+      - run: >
+          xcodebuild build -project Soi.xcodeproj -scheme Soi -configuration Release
+          -sdk iphoneos -destination 'generic/platform=iOS' -derivedDataPath out CODE_SIGNING_ALLOWED=NO
+      - run: |
+          set -e
+          ID=$(sed -n 's/^SOI_BUNDLE_ID *= *//p' Config.xcconfig | tr -d ' \r')
+          APP=out/Build/Products/Release-iphoneos/Soi.app
+          for f in App/Soi Broadcast/SoiBroadcast; do sed "s/\$(SOI_BUNDLE_ID)/$ID/g" $f.entitlements > "$(basename $f).ent"; done
+          codesign -f -s - --entitlements SoiBroadcast.ent "$APP/PlugIns/SoiBroadcast.appex"
+          codesign -f -s - --entitlements Soi.ent "$APP"
+          mkdir -p Payload && cp -R "$APP" Payload/ && zip -qry Soi.ipa Payload
+      - uses: actions/upload-artifact@v4
+        with: { name: Soi-iPhone, path: ios/Soi.ipa, if-no-files-found: error }
